@@ -33,6 +33,34 @@ graph.add_edge('Chat_node',END)
 
 chatbot = graph.compile(checkpointer=checkpointer)
 
+
+
+
+# for message_chunk, metadata in chatbot.stream(
+#     {'messages':[HumanMessage(content='what is the recipe to make pasta')]},
+#     config={'configurable':{'thread_id':'thread-1'}},
+#     stream_mode='messages'
+# ):
+#     if message_chunk.content:
+#         print(message_chunk.content, end=" ", flush=True)
+
+ 
+
+
+
+# for message_chunk, metadata in chatbot.stream(
+#     {'message':[HumanMessage(content='what is the recipe to make pasta')]},
+#     config={'configurable':{'thread_id':'thread-1'}},
+#     stream_mode='messages'):
+ 
+
+#     if message_chunk.content:
+#         print(message_chunk.content, end=" ", flush=True)
+    
+        
+
+
+
 #initial_state={'messages':[HumanMessage(content='What is the Capital of India')]}
 
 #result=chatbot.invoke(initial_state)['messages'][-1].content
